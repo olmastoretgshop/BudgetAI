@@ -1,0 +1,44 @@
+# dependencies and builds
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# local test database
+.data/
+
+# secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# system files
+.DS_Store
+Thumbs.db
+.vercel
+
+# Python cache and local databases
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+
+# Node.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local and deployment files
+.data/
+.vercel/
+.DS_Store
+Thumbs.db
